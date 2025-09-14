@@ -2,3 +2,6 @@ Elementary School: Calamba Elementary School
 Year Graduated: 2017
 High School: Calamba National High School
 Year Graduated: 2022
+College: CSUCC
+Program: BSIT
+Year Level: 3rd Year
